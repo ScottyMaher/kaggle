@@ -1,0 +1,26 @@
+[project]
+name = "kaggle"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "duckdb>=1.4.3",
+    "marimo>=0.18.4",
+    "pandas>=2.3.3",
+    "polars[pyarrow]>=1.36.1",
+    "python-lsp-ruff>=2.3.0",
+    "python-lsp-server>=1.14.0",
+    "ruff",
+    "scikit-learn>=1.8.0",
+    "sqlglot>=28.1.0",
+    "websockets>=15.0.1",
+]
+
+[dependency-groups]
+dev = [
+    "kaggle",
+]
+
+[tool.uv.sources]
+kaggle = { workspace = true }
